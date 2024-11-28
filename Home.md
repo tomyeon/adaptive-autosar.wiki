@@ -4,6 +4,8 @@ OARA is open source ARA(Adaptive AUTOSAR Runtime for Adaptive Application).
 
 ## Concept
 
+See [Concept](Concept) page for more details
+
 ## EM
 
 ## PERsistency
