@@ -12,5 +12,8 @@ OARA aims for an efficient implementation that can be used in real vehicles. So,
 
 ## Design Documents
 
-### Diagram
+### Sequence Diagram
+@startuml
+@enduml
+
 
